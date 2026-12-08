@@ -30,7 +30,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; font-size: 30px;}
 body { min-width: 320px; margin: 0; background: var(--paper); }
 button, a { font: inherit; }
 button { color: inherit; }

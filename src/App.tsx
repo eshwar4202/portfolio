@@ -130,7 +130,7 @@ function App() {
         <section className="hero section-container">
           <div className="hero-main">
             <p className="overline">Computer Science Engineer</p>
-            <h1>D Sathishwaran</h1>
+            <p className="text-4xl font-bold">D Sathishwaran</p>
             <p className="hero-summary">I work on software projects, research problems, and the systems that connect them.</p>
             <div className="hero-links">
               <button className="text-link text-link-primary" onClick={() => scrollTo('work')}>View selected work <ArrowUpRight size={16} /></button>
